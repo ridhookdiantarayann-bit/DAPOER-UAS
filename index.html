@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#fff56a">
+    <title>DAPOER BANGKA ONLINE | Beranda</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><span>Dapur
+                Bangka</span><small>Online</small></a><button class="menu-toggle" aria-label="Buka menu"
+            aria-expanded="false">☰</button>
+        <nav class="nav-links"><a href="index.html">Beranda</a><a href="katalog.html">Katalog</a><a
+                href="tentang.html">Tentang Kami</a><a href="kontak.html">Kontak</a></nav>
+        <div class="header-actions"><a class="search-link" href="katalog.html" aria-label="Cari produk">⌕</a><a
+                class="cart-link" href="katalog.html#pemesanan" aria-label="Keranjang">🛒</a></div>
+    </header>
+    <main>
+        <section class="hero section-wrap">
+            <div class="hero-copy"><span class="eyebrow">Oleh-oleh pilihan dari Pulau Bangka</span>
+                <h1>Rasa Autentik<br>Khas Bangka</h1>
+                <p>Nikmati cita rasa khas Bangka di rumah. Pilih camilan favorit, kami antar sampai tujuan.</p><a
+                    class="button" href="katalog.html">Lihat Katalog <span>→</span></a>
+            </div>
+            <div class="hero-art" role="img" aria-label="Sajian kuliner khas Bangka">
+                <div class="plate"><span>🍲</span></div>
+                <div class="art-note">Dibuat dengan<br>resep tradisional</div>
+            </div>
+        </section>
+        <section class="section-wrap products-section">
+            <div class="section-heading">
+                <div><span class="eyebrow">Pilihan untukmu</span>
+                    <h2>Produk Terlaris</h2>
+                </div><a class="button" href="katalog.html">Lihat Semua →</a>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-art"><img class="product-photo" src="assets/image/pempeklenjer.jpg"
+                            alt="Foto Pempek Lenjer" onerror="this.hidden=true">
+                    </div>
+                    <h3>Pempek Lenjer 250 gr</h3>
+                    <div class="product-meta"><strong>Rp 35.000</strong><span class="category-tag">Beku</span></div>
+                    <p class="stock">Stok tersedia: 40</p><a class="add-button" href="katalog.html">Lihat Produk</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-art"><img class="product-photo" src="assets/image/otakbakar.jpg"
+                            alt="Foto Otak-otak Bakar" onerror="this.hidden=true"></div>
+                    <h3>Otak-otak Bakar isi 10</h3>
+                    <div class="product-meta"><strong>Rp 50.000</strong><span class="category-tag">Beku</span></div>
+                    <p class="stock">Stok tersedia: 25</p><a class="add-button" href="katalog.html">Lihat Produk</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-art"><img class="product-photo" src="assets/image/kerupukudang.jpg"
+                            alt="Foto Kerupuk Udang" onerror="this.hidden=true">
+                    </div>
+                    <h3>Kerupuk Udang 100 gr</h3>
+                    <div class="product-meta"><strong>Rp 15.000</strong><span class="category-tag">Camilan</span></div>
+                    <p class="stock">Stok tersedia: 35</p><a class="add-button" href="katalog.html">Lihat Produk</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-art"><img class="product-photo" src="assets/image/sambalterasi.jpg"
+                            alt="Foto Sambal Terasi" onerror="this.hidden=true">
+                    </div>
+                    <h3>Sambal Terasi 150 gr</h3>
+                    <div class="product-meta"><strong>Rp 30.000</strong><span class="category-tag">Bumbu</span></div>
+                    <p class="stock">Stok tersedia: 25</p><a class="add-button" href="katalog.html">Lihat Produk</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>Dapur Bangka Online <span>Kelompok 3</span></footer>
+    <script>document.querySelector('.menu-toggle').addEventListener('click', e => {const n = document.querySelector('.nav-links'), o = n.classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(o));});</script>
+</body>
+
+</html>

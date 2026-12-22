@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#fff56a">
+    <title>Dapur Bangka Online | Katalog dan Pemesanan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><span>Dapur
+                Bangka</span><small>Online</small></a><button class="menu-toggle" aria-label="Buka menu"
+            aria-expanded="false">☰</button>
+        <nav class="nav-links"><a href="index.html">Beranda</a><a href="katalog.html">Katalog</a><a
+                href="tentang.html">Tentang Kami</a><a href="kontak.html">Kontak</a></nav>
+        <div class="header-actions"><a class="search-link" href="#katalog" aria-label="Cari produk">⌕</a><a
+                class="cart-link" href="#pemesanan" aria-label="Lihat keranjang">🛒 <span id="cart-count">0</span></a>
+        </div>
+    </header>
+    <main>
+        <section class="section-wrap products-section" id="katalog">
+            <div class="section-heading">
+                <div><span class="eyebrow">Pilihan untukmu</span>
+                    <h2>Katalog Produk</h2>
+                </div><label class="search-box"><span>⌕</span><input id="search" type="search"
+                        placeholder="Cari produk..." aria-label="Cari produk"></label>
+            </div>
+            <div class="filter-row" id="filters" aria-label="Filter kategori"></div>
+            <div class="product-grid" id="product-grid"></div>
+            <p class="empty-state" id="empty-state" hidden>Produk tidak ditemukan. Coba kata kunci atau kategori lain.
+            </p>
+        </section>
+        <section class="order-section" id="pemesanan">
+            <div class="section-wrap order-layout">
+                <div class="order-intro"><span class="eyebrow">Mudah dan praktis</span>
+                    <h2>Pesan dari rumah,<br>nikmati rasa Bangka.</h2>
+                    <p>Isi data pengiriman, pilih tujuan, lalu cek kembali ringkasan pesanan sebelum dikirim.</p>
+                    <div class="delivery-note">🚚 <span>Pengiriman tersedia ke seluruh Bangka Belitung dan
+                            sekitarnya.</span></div>
+                </div>
+                <form class="order-card" id="order-form" novalidate>
+                    <h3>Form Pemesanan</h3><label>Nama Lengkap<input id="name" autocomplete="name"
+                            placeholder="Nama penerima"></label><label>Nomor Telepon<input id="phone"
+                            inputmode="numeric" autocomplete="tel" placeholder="08xxxxxxxxxx"></label><label>Alamat
+                        Pengiriman<textarea id="address" rows="3"
+                            placeholder="Alamat lengkap (minimal 20 karakter)"></textarea></label><label>Tujuan
+                        Pengiriman<select id="destination">
+                            <option value="">Pilih tujuan pengiriman</option>
+                        </select></label>
+                    <div class="summary-title">
+                        <h4>Rincian Pesanan</h4><button class="text-button" type="button" id="reset">Kosongkan</button>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Produk</th>
+                                    <th>Jumlah</th>
+                                    <th>Subtotal</th>
+                                </tr>
+                            </thead>
+                            <tbody id="order-items">
+                                <tr>
+                                    <td colspan="3" class="empty-cart">Belum ada produk dipilih.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="totals">
+                        <div><span>Subtotal</span><strong id="subtotal">Rp 0</strong></div>
+                        <div><span>Diskon</span><strong id="discount">Rp 0</strong></div>
+                        <div><span>Ongkos kirim</span><strong id="shipping">Rp 0</strong></div>
+                        <div class="grand-total"><span>Total</span><strong id="total">Rp 0</strong></div>
+                    </div><button class="button submit-button" type="submit">🛒 Pesan Sekarang</button>
+                    <p class="form-feedback" id="form-feedback" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>© 2025 Dapur Bangka Online <span>Dibuat dengan rasa bangga dari Bangka.</span></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
